@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "description": "Belajar Node.js",
+    "done": true,
+    "createdAt": "2025-11-04T18:22:02.987Z",
+    "finishedAt": "2025-11-04T18:22:18.681Z"
+  },
+  {
+    "id": 2,
+    "description": "Web sederhana",
+    "done": false,
+    "createdAt": "2025-11-04T18:26:13.745Z"
+  },
+  {
+    "id": 3,
+    "description": "Membuat Task Manager Sederhana",
+    "done": false,
+    "createdAt": "2025-11-04T18:27:01.162Z"
+  },
+  {
+    "id": 4,
+    "description": "Belajar Node Js",
+    "done": false,
+    "createdAt": "2025-11-04T18:30:29.803Z"
+  }
+]
